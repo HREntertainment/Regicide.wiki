@@ -7,7 +7,8 @@ Theme: Fantasy, turn based
 
 Games to consider: 
 •	secret of evermore
-•	final fantasy
+•	final fantasy(7)
+•	overworld
 
 Features:
 •	Stealth
